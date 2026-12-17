@@ -2,15 +2,15 @@
 
 ## Contexto
 
-Este projeto foi desenvolvido durante a etapa final de um processo seletivo para a posição de **Community Manager** em uma agência de comunicação e marketing, no qual fui **aprovada e contratada para a função**.
+Desenvolvi este projeto na etapa final do processo seletivo de uma agência de comunicação e marketing. Fui **aprovada e contratada como Community Manager**.
 
-O desafio prático foi estruturado em duas etapas, contemplando atividades de **Social Listening, SAC 2.0 e Copywriting**, com o objetivo de avaliar a capacidade analítica, estratégica e criativa, além da organização de demandas e da tomada de decisão em diferentes cenários de comunicação digital.
+O desafio reuniu **Social Listening, SAC 2.0 e Copywriting** em duas etapas.
 
-A primeira etapa simulou a gestão das redes sociais de uma instituição de ensino bilíngue, envolvendo interações com pais, responsáveis e alunos, desde dúvidas comerciais até situações sensíveis com potencial de crise reputacional.
+Na primeira, organizei o atendimento nas redes sociais de uma instituição de ensino bilíngue. As demandas de famílias e alunos iam de dúvidas sobre matrículas a relatos que exigiam atenção imediata à segurança dos estudantes.
 
-A segunda etapa contemplou a criação de conteúdos estratégicos para três marcas fictícias de diferentes segmentos, considerando as particularidades de cada público, os objetivos de comunicação e os formatos de publicação.
+Na segunda, desenvolvi conteúdos para três marcas dos segmentos de educação, alimentação e construção civil.
 
-Os dados, perfis, personagens e situações apresentados nos casos são fictícios, conforme estabelecido no briefing do processo seletivo.
+> Os dados, os perfis, as situações de atendimento e as três marcas da etapa de copywriting são fictícios.
 
 ## Objetivo
 
@@ -22,11 +22,11 @@ O projeto também teve como objetivo demonstrar a integração entre análise de
 
 ### Social Listening e SAC 2.0
 
-A primeira etapa foi desenvolvida a partir de cinco situações fictícias de atendimento recebidas por meio de comentários públicos e mensagens privadas no Instagram.
+No início do expediente, havia cinco demandas na fila do Instagram, entre comentários públicos e mensagens privadas.
 
-O cenário simulava o início de um expediente com diferentes demandas acumuladas, exigindo a definição de critérios de classificação, priorização e acompanhamento dos atendimentos.
+Para organizar a fila, defini critérios de classificação, prioridade e acompanhamento.
 
-A estrutura de funcionamento do **Buzzmonitor** foi utilizada como referência para a simulação dos processos de gestão e monitoramento das interações.
+Simulei a classificação das interações com base nos campos do **Buzzmonitor**, sem acessar a plataforma durante o exercício.
 
 ### Construção da Taxonomia
 
@@ -79,7 +79,7 @@ A classificação foi estruturada considerando a possibilidade de reavaliação 
 
 ### Análise e Gestão dos Atendimentos
 
-Foram analisados cinco casos fictícios, considerando as particularidades de cada público, o canal de comunicação, o sentimento identificado e os possíveis impactos para o consumidor e para a marca.
+Foram analisados cinco casos, considerando as particularidades de cada público, o canal de comunicação, o sentimento identificado e os possíveis impactos para o consumidor e para a marca.
 
 | Caso | Demanda | Sentimento | Prioridade | Status proposto |
 |---|---|---|---|---|
@@ -144,7 +144,7 @@ Essa abordagem possibilita uma leitura mais precisa do volume de trabalho da equ
 
 ### Copywriting e Estratégia de Conteúdo
 
-A segunda etapa do projeto contemplou o desenvolvimento de conteúdos para três marcas fictícias de diferentes segmentos.
+Para cada marca, adaptei a linguagem e a chamada para ação ao público e ao formato da publicação.
 
 As propostas foram elaboradas considerando:
 
@@ -252,13 +252,11 @@ Com base nas situações analisadas, foram apresentadas as seguintes recomendaç
 - Diferenciar o volume de mensagens recebidas da quantidade de casos únicos.
 - Utilizar os dados de atendimento como fonte de informações para decisões estratégicas de comunicação e relacionamento.
 
-### Resultado Profissional
+### Aplicação Profissional
 
-O projeto foi apresentado durante a etapa final do processo seletivo, no qual fui **aprovada para a posição de Community Manager**.
+Hoje, como Community Manager, aplico esses critérios para priorizar atendimentos, analisar o sentimento das interações e acompanhar demandas que dependem de outras equipes. Também produzo conteúdo para redes sociais.
 
-Atualmente, aplico na minha rotina profissional competências relacionadas à gestão de comunidades, monitoramento de redes sociais, SAC 2.0, classificação de interações, análise de sentimentos, acompanhamento de demandas e produção de conteúdo.
-
-Por se tratar de um exercício com cenários fictícios, os resultados apresentados correspondem às entregas desenvolvidas e à aprovação no processo seletivo. Não foram mensurados indicadores de desempenho de campanhas ou atendimentos reais.
+Como as peças e os atendimentos foram desenvolvidos para o teste, não há métricas de desempenho em canais reais.
 
 ## Habilidades Demonstradas
 
@@ -305,10 +303,6 @@ O documento reúne as duas etapas do projeto, incluindo os cenários apresentado
 
 ## Observações
 
-Este projeto foi desenvolvido em contexto de avaliação profissional, a partir de situações e dados fictícios fornecidos durante um processo seletivo.
-
 As respostas, estratégias, análises, propostas de conteúdo e direcionamentos criativos foram desenvolvidos por mim.
-
-A classificação das interações foi realizada de forma simulada, utilizando o modelo de funcionamento do Buzzmonitor como referência, sem acesso à plataforma durante o exercício.
 
 As imagens conceituais foram desenvolvidas com apoio de inteligência artificial generativa para fins de direcionamento artístico.
