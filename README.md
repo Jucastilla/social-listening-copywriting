@@ -52,11 +52,32 @@ Inicialmente, foi desenvolvida uma proposta de taxonomia para organização e cl
 
 A estrutura contemplou **15 tags**, distribuídas em três categorias.
 
-| Categoria | Quantidade | Classificações |
-|---|---:|---|
-| Público | 4 | Potencial responsável, responsável, aluno e não identificado |
-| Assunto | 7 | Matrículas, mensalidades, documentação escolar, eventos escolares, relacionamento, segurança escolar e bullying/cyberbullying |
-| Tipo de manifestação | 4 | Dúvida, solicitação, reclamação e elogio |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="420">Categoria</th>
+      <th width="280">Quantidade</th>
+      <th width="1300">Classificações</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Público</td>
+      <td align="center">4</td>
+      <td>Potencial responsável, responsável, aluno e não identificado</td>
+    </tr>
+    <tr>
+      <td>Assunto</td>
+      <td align="center">7</td>
+      <td>Matrículas, mensalidades, documentação escolar, eventos escolares, relacionamento, segurança escolar e bullying/cyberbullying</td>
+    </tr>
+    <tr>
+      <td>Tipo de manifestação</td>
+      <td align="center">4</td>
+      <td>Dúvida, solicitação, reclamação e elogio</td>
+    </tr>
+  </tbody>
+</table>
 
 Cada atendimento receberia uma classificação de público, uma de tipo de manifestação e uma ou mais classificações de assunto, conforme o contexto da interação.
 
@@ -76,22 +97,65 @@ A análise considerou o contexto completo das mensagens, incluindo ironias, emoj
 
 Foram estabelecidos quatro níveis de prioridade para organização da fila de atendimento.
 
-| Prioridade | Critério de classificação |
-|---|---|
-| Baixa | Interações gerais sem necessidade de atendimento imediato |
-| Média | Dúvidas e solicitações rotineiras, sem prazo crítico ou risco imediato |
-| Alta | Reclamações relevantes, reincidências, falhas de atendimento ou demandas com prazo próximo |
-| Urgente | Situações envolvendo segurança, integridade física ou emocional, exposição de dados pessoais ou potencial crise reputacional |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="440">Prioridade</th>
+      <th width="1560">Critério de classificação</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Baixa</td>
+      <td>Interações gerais sem necessidade de atendimento imediato</td>
+    </tr>
+    <tr>
+      <td>Média</td>
+      <td>Dúvidas e solicitações rotineiras, sem prazo crítico ou risco imediato</td>
+    </tr>
+    <tr>
+      <td>Alta</td>
+      <td>Reclamações relevantes, reincidências, falhas de atendimento ou demandas com prazo próximo</td>
+    </tr>
+    <tr>
+      <td>Urgente</td>
+      <td>Situações envolvendo segurança, integridade física ou emocional, exposição de dados pessoais ou potencial crise reputacional</td>
+    </tr>
+  </tbody>
+</table>
 
 Também foram definidos cinco status para acompanhamento do ciclo de atendimento.
 
-| Status | Definição |
-|---|---|
-| Novo | Atendimento recebido e ainda não tratado |
-| Aberto | Atendimento em análise ou andamento |
-| Pendente | Aguardando informações ou retorno da área responsável |
-| Resolvido | Solução ou orientação definitiva apresentada ao usuário |
-| Fechado | Atendimento concluído, com histórico atualizado e sem pendências |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="440">Status</th>
+      <th width="1560">Definição</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Novo</td>
+      <td>Atendimento recebido e ainda não tratado</td>
+    </tr>
+    <tr>
+      <td>Aberto</td>
+      <td>Atendimento em análise ou andamento</td>
+    </tr>
+    <tr>
+      <td>Pendente</td>
+      <td>Aguardando informações ou retorno da área responsável</td>
+    </tr>
+    <tr>
+      <td>Resolvido</td>
+      <td>Solução ou orientação definitiva apresentada ao usuário</td>
+    </tr>
+    <tr>
+      <td>Fechado</td>
+      <td>Atendimento concluído, com histórico atualizado e sem pendências</td>
+    </tr>
+  </tbody>
+</table>
 
 A classificação foi estruturada considerando a possibilidade de reavaliação das prioridades conforme a evolução de cada demanda.
 
@@ -99,13 +163,54 @@ A classificação foi estruturada considerando a possibilidade de reavaliação 
 
 Foram analisados cinco casos, considerando as particularidades de cada público, o canal de comunicação, o sentimento identificado e os possíveis impactos para o consumidor e para a marca.
 
-| Caso | Demanda | Sentimento | Prioridade | Status proposto |
-|---|---|---|---|---|
-| 01 | Mensalidades e disponibilidade de vagas | Neutro | Média | Pendente |
-| 02 | Atraso na entrega de documentação escolar | Negativo | Alta | Pendente |
-| 03 | Informações sobre evento escolar | Neutro | Média | Resolvido |
-| 04 | Segurança escolar e exposição de dados pessoais | Negativo | Urgente | Pendente |
-| 05 | Relato de cyberbullying | Negativo | Urgente | Pendente |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="180">Caso</th>
+      <th width="860">Demanda</th>
+      <th width="300">Sentimento</th>
+      <th width="280">Prioridade</th>
+      <th width="380">Status proposto</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">01</td>
+      <td>Mensalidades e disponibilidade de vagas</td>
+      <td>Neutro</td>
+      <td>Média</td>
+      <td>Pendente</td>
+    </tr>
+    <tr>
+      <td align="center">02</td>
+      <td>Atraso na entrega de documentação escolar</td>
+      <td>Negativo</td>
+      <td>Alta</td>
+      <td>Pendente</td>
+    </tr>
+    <tr>
+      <td align="center">03</td>
+      <td>Informações sobre evento escolar</td>
+      <td>Neutro</td>
+      <td>Média</td>
+      <td>Resolvido</td>
+    </tr>
+    <tr>
+      <td align="center">04</td>
+      <td>Segurança escolar e exposição de dados pessoais</td>
+      <td>Negativo</td>
+      <td>Urgente</td>
+      <td>Pendente</td>
+    </tr>
+    <tr>
+      <td align="center">05</td>
+      <td>Relato de cyberbullying</td>
+      <td>Negativo</td>
+      <td>Urgente</td>
+      <td>Pendente</td>
+    </tr>
+  </tbody>
+</table>
 
 Para cada situação, foram desenvolvidos:
 
@@ -124,13 +229,42 @@ As respostas foram elaboradas considerando o tom de voz da marca, a adequação 
 
 A organização da fila de atendimento considerou critérios relacionados à gravidade, urgência, vulnerabilidade dos envolvidos, exposição pública, risco reputacional e impacto da ausência de resolução.
 
-| Ordem | Demanda | Justificativa |
-|---|---|---|
-| 1ª | Segurança escolar e exposição de dados | Risco à segurança de uma criança, exposição de informações pessoais e possibilidade de recorrência |
-| 2ª | Cyberbullying | Vulnerabilidade de uma adolescente, exposição indevida de imagens e impacto emocional |
-| 3ª | Documentação escolar | Tentativas anteriores sem resolução e risco de perda de vaga |
-| 4ª | Mensalidades e vagas | Oportunidade comercial e maior tempo de espera |
-| 5ª | Evento escolar | Dúvida informativa com possibilidade de orientação direta |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="200">Ordem</th>
+      <th width="620">Demanda</th>
+      <th width="1180">Justificativa</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">1ª</td>
+      <td>Segurança escolar e exposição de dados</td>
+      <td>Risco à segurança de uma criança, exposição de informações pessoais e possibilidade de recorrência</td>
+    </tr>
+    <tr>
+      <td align="center">2ª</td>
+      <td>Cyberbullying</td>
+      <td>Vulnerabilidade de uma adolescente, exposição indevida de imagens e impacto emocional</td>
+    </tr>
+    <tr>
+      <td align="center">3ª</td>
+      <td>Documentação escolar</td>
+      <td>Tentativas anteriores sem resolução e risco de perda de vaga</td>
+    </tr>
+    <tr>
+      <td align="center">4ª</td>
+      <td>Mensalidades e vagas</td>
+      <td>Oportunidade comercial e maior tempo de espera</td>
+    </tr>
+    <tr>
+      <td align="center">5ª</td>
+      <td>Evento escolar</td>
+      <td>Dúvida informativa com possibilidade de orientação direta</td>
+    </tr>
+  </tbody>
+</table>
 
 Os dois primeiros casos seriam conduzidos em paralelo, considerando a urgência e a gravidade de ambas as situações.
 
@@ -152,11 +286,28 @@ Mensagens adicionais relacionadas à mesma solicitação seriam vinculadas ao at
 
 A tabela abaixo apresenta um exemplo ilustrativo dessa metodologia.
 
-| Indicador | Quantidade |
-|---|---:|
-| Mensagens recebidas sobre a mesma demanda | 5 |
-| Usuários envolvidos | 1 |
-| Casos únicos | 1 |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="1560">Indicador</th>
+      <th width="440">Quantidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Mensagens recebidas sobre a mesma demanda</td>
+      <td align="center">5</td>
+    </tr>
+    <tr>
+      <td>Usuários envolvidos</td>
+      <td align="center">1</td>
+    </tr>
+    <tr>
+      <td>Casos únicos</td>
+      <td align="center">1</td>
+    </tr>
+  </tbody>
+</table>
 
 Essa abordagem possibilita uma leitura mais precisa do volume de trabalho da equipe e da recorrência dos problemas, contribuindo para a qualidade dos dados utilizados em relatórios gerenciais.
 
@@ -174,11 +325,36 @@ As propostas foram elaboradas considerando:
 - Construção de chamadas para ação (CTA).
 - Direcionamento criativo para a equipe de design.
 
-| Projeto | Segmento | Formato | Objetivo |
-|---|---|---|---|
-| Escola Horizonte | Educação | Post estático | Incentivar inscrições para uma visita guiada |
-| Forno de Bairro | Alimentação | Reel | Estimular reservas de produtos por mensagem privada |
-| Traço do Alto | Construção civil | Carrossel | Incentivar o agendamento de visitas técnicas |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="400">Projeto</th>
+      <th width="360">Segmento</th>
+      <th width="340">Formato</th>
+      <th width="900">Objetivo</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Escola Horizonte</td>
+      <td>Educação</td>
+      <td>Post estático</td>
+      <td>Incentivar inscrições para uma visita guiada</td>
+    </tr>
+    <tr>
+      <td>Forno de Bairro</td>
+      <td>Alimentação</td>
+      <td>Reel</td>
+      <td>Estimular reservas de produtos por mensagem privada</td>
+    </tr>
+    <tr>
+      <td>Traço do Alto</td>
+      <td>Construção civil</td>
+      <td>Carrossel</td>
+      <td>Incentivar o agendamento de visitas técnicas</td>
+    </tr>
+  </tbody>
+</table>
 
 #### 01 — Escola Horizonte
 
@@ -292,6 +468,8 @@ Como as peças e os atendimentos foram desenvolvidos para o teste, não há mét
 
 ### Análise e Gestão
 
+- Pesquisa de Mercado
+- Pesquisa de Boas Práticas
 - Análise de Sentimentos
 - Análise Qualitativa de Dados
 - Construção de Taxonomias
@@ -301,6 +479,7 @@ Como as peças e os atendimentos foram desenvolvidos para o teste, não há mét
 - Elaboração de Relatórios Gerenciais
 - Pensamento Analítico
 - Tomada de Decisão
+- Aprendizagem Autônoma
 
 ### Conteúdo e Criatividade
 
@@ -315,7 +494,7 @@ Como as peças e os atendimentos foram desenvolvidos para o teste, não há mét
 
 ### Teste Prático de Social Listening e Copywriting
 
-[Visualizar documento completo em PDF](documentos/Teste_Pratico_Social_Listening_Copywriting.pdf)
+[Visualizar documento completo em PDF](https://github.com/Jucastilla/social-listening-copywriting/blob/main/documentos/Teste_Pratico_Social_Listening_Copywriting.pdf)
 
 O documento reúne as duas etapas do projeto, incluindo os cenários apresentados, as respostas desenvolvidas, as justificativas estratégicas, os critérios de classificação, os fluxos de atendimento, as propostas de copywriting e as referências visuais.
 
