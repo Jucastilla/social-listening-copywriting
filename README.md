@@ -20,13 +20,31 @@ O projeto também teve como objetivo demonstrar a integração entre análise de
 
 ## Desenvolvimento
 
+### Pesquisa de Mercado e Boas Práticas
+
+Antes de iniciar a execução do desafio, realizei uma pesquisa de mercado sobre as boas práticas de Social Listening, Community Management e SAC 2.0, buscando compreender os processos, as metodologias e os critérios de atendimento adotados no mercado.
+
+Dediquei especial atenção ao estudo do **Buzzmonitor**, ferramenta utilizada como referência no desafio, explorando suas funcionalidades e possibilidades de aplicação na gestão de comunidades e no monitoramento de redes sociais.
+
+A pesquisa contemplou:
+
+- Boas práticas de atendimento e relacionamento digital.
+- Metodologias de classificação e análise de sentimentos.
+- Estruturação de taxonomias e utilização de tags.
+- Gestão de tickets e fluxos de atendimento.
+- Critérios de priorização e encaminhamento de demandas.
+- Gestão de crises e monitoramento de riscos reputacionais.
+- Organização e qualidade dos dados para geração de relatórios.
+
+Esse levantamento serviu de base para a construção da metodologia aplicada ao projeto, orientando as decisões estratégicas e operacionais ao longo do desafio.
+
 ### Social Listening e SAC 2.0
 
-No início do expediente, havia cinco demandas na fila do Instagram, entre comentários públicos e mensagens privadas.
+O cenário apresentado contemplava cinco demandas na fila de atendimento do Instagram, entre comentários públicos e mensagens privadas.
 
-Para organizar a fila, defini critérios de classificação, prioridade e acompanhamento.
+Com base na pesquisa realizada, defini critérios de classificação, prioridade e acompanhamento para cada interação.
 
-Simulei a classificação das interações com base nos campos do **Buzzmonitor**, sem acessar a plataforma durante o exercício.
+A aplicação desses critérios foi simulada considerando a estrutura e as funcionalidades do **Buzzmonitor**, sem acesso direto à plataforma durante a execução do exercício.
 
 ### Construção da Taxonomia
 
